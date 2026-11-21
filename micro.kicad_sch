@@ -2748,10 +2748,6 @@
 		(uuid "59ad5224-ab93-451b-b205-3b3c60c4dc5f")
 	)
 	(no_connect
-		(at 177.8 87.63)
-		(uuid "5c3d615e-7083-4022-ba08-8d449fbce70b")
-	)
-	(no_connect
 		(at 35.56 148.59)
 		(uuid "5fb09382-a20c-48b7-89cc-30f61a338f53")
 	)
@@ -3660,6 +3656,17 @@
 			(justify left)
 		)
 		(uuid "293da574-7ec1-437f-a907-cf5f02a9f331")
+	)
+	(hierarchical_label "COL_2"
+		(shape input)
+		(at 177.8 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2e2e5f71-4691-48c6-a780-c3fa0f82ae6f")
 	)
 	(hierarchical_label "COL_1"
 		(shape input)

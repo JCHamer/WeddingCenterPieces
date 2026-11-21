@@ -1,0 +1,240 @@
+(footprint "SK6812-MINI-E_ReverseMount_Reversible"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.56 2.51 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "49839167-ba3c-4260-8d0e-7d495e9f2f68")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SK6812-MINI-E_ReverseMount_Reversible"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "8111fd2e-8af7-42b9-b1e3-36e2d87cab83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9808989-0bf8-4735-806a-410849b9104c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "61b535bb-357d-4266-810b-e07013cf6ce7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy -2.9 1.55) (xy -2.3 1.55) (xy -2.3 2.15)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "fce474fe-519c-474f-a024-4abffa6a8dd7")
+	)
+	(fp_poly
+		(pts
+			(xy 2.9 1.55) (xy 2.3 1.55) (xy 2.3 2.15)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "B.SilkS")
+		(uuid "12ddfc09-bf1c-43e8-921e-d445a440b85b")
+	)
+	(fp_line
+		(start -1.6 -1.4)
+		(end 1.6 -1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "7d4a4d60-675d-42be-b898-a533d7dcf0f5")
+	)
+	(fp_line
+		(start -1.6 1.4)
+		(end -1.6 -1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "035628a1-8d17-4af6-a951-f6b412ce7978")
+	)
+	(fp_line
+		(start 1.6 -1.4)
+		(end 1.6 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "27d76d59-184c-4adc-8e6d-ef9bbc753c36")
+	)
+	(fp_line
+		(start 1.6 1.4)
+		(end -1.6 1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "b1a3257b-dd0e-4165-b0b2-fe5ed2bdad78")
+	)
+	(fp_line
+		(start -1.9 -1.7)
+		(end 1.9 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c75ccd03-be09-4cbe-b57d-0499c88e6354")
+	)
+	(fp_line
+		(start -1.9 1.7)
+		(end -1.9 -1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "37cd4422-bc14-409b-ba59-34c1685bb504")
+	)
+	(fp_line
+		(start 1.9 -1.7)
+		(end 1.9 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e9b54390-c7dd-4e57-9c04-8dc3816555af")
+	)
+	(fp_line
+		(start 1.9 1.7)
+		(end -1.9 1.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "09e3ee9a-30b2-416d-896d-689025302378")
+	)
+	(fp_text user "REF**"
+		(at 1.66 3.1 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "da3db917-b807-440f-8fd5-526f2bfba8b7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.8 0.75)
+		(size 1.65 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b2e888a5-903c-43d5-995e-055b18faa40e")
+	)
+	(pad "1" smd rect
+		(at 2.8 0.75)
+		(size 1.65 0.82)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(uuid "73d54c67-7d9f-4f76-929b-985f47c71fa3")
+	)
+	(pad "2" smd roundrect
+		(at -2.8 -0.75)
+		(size 1.65 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "294e06b8-7a7c-47e0-b09d-71af5620c0e1")
+	)
+	(pad "2" smd roundrect
+		(at 2.8 -0.75)
+		(size 1.65 0.82)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2d5b70fd-025b-4315-8419-6e76b91b5410")
+	)
+	(pad "3" smd roundrect
+		(at -2.8 -0.75)
+		(size 1.65 0.82)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "48822644-cc5a-4987-9e19-5be834356f70")
+	)
+	(pad "3" smd roundrect
+		(at 2.8 -0.75)
+		(size 1.65 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "2d6640a9-2883-4061-9da5-f22ff292b078")
+	)
+	(pad "4" smd roundrect
+		(at -2.8 0.75)
+		(size 1.65 0.82)
+		(layers "B.Cu" "B.Mask" "B.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d44aa0e9-b9a0-4b6b-8873-e165a20c5d4c")
+	)
+	(pad "4" smd roundrect
+		(at 2.8 0.75)
+		(size 1.65 0.82)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9fb1610b-582d-4803-aea8-79df8726e161")
+	)
+	(embedded_fonts no)
+	(model "/home/jonathan/Programming/Workspace/KiCAD/GlobalParts/Footprints/Keebio-Parts.pretty/3dmodels/SK6812MINI-E v1.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 0 180)
+		)
+	)
+)
