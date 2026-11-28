@@ -181,6 +181,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -192,6 +193,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -203,6 +205,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -491,6 +494,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -576,7 +580,7 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
       "Net-(U1-USB_DM)": [
         "USB_Data"
@@ -775,7 +779,7 @@
         "uuid": "4e0ee48d-0121-4621-a533-4795bdfb88f1"
       }
     ],
-    "used_designators": "#PWR1-3,#PWR5-8,#PWR12,#PWR21,#PWR25,#PWR50-60,#PWR106,FB1-2,D2,D8-9,D11,C20-24,F1,R1,TP7-8,H5,H9,K3-4",
+    "used_designators": "#PWR1-3,#PWR5-8,#PWR12,#PWR21,#PWR25,#PWR50-60,#PWR106,C20-24,D2-3,D8-9,D11,F1,FB1-2,H5,H9,K3-4,R1,R15-17,TP7-8",
     "variants": []
   },
   "sheets": [
