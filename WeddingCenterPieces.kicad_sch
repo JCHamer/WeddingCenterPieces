@@ -905,7 +905,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e097710-525f-4e51-8c88-fe5fccdf3f72")
-		(property "Reference" "J2"
+		(property "Reference" "J3"
 			(at 79.375 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -970,7 +970,7 @@
 		(instances
 			(project "WeddingCenterPieces"
 				(path "/4e0ee48d-0121-4621-a533-4795bdfb88f1"
-					(reference "J2")
+					(reference "J3")
 					(unit 1)
 				)
 			)
